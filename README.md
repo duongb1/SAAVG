@@ -4,7 +4,7 @@
 
 ## 📖 About The Project
 
-This repository introduces **SAAVG**, a multi-class dataset for **Visual Grounding** in Synthetic Aperture Radar (SAR) imagery.
+This repository introduces **SAAVG**, a dataset for **Visual Grounding** in Synthetic Aperture Radar (SAR) imagery.
 
 **⚠️ IMPORTANT NOTICE REGARDING DATASET DISTRIBUTION:**
 To strictly comply with the copyright and licensing terms of the original authors, this repository DOES NOT contain any original SAR images. We only provide the referring expressions and a utility script to help you extract the required images after you have legally downloaded the source datasets.
